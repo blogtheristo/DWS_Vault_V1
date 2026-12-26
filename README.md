@@ -67,6 +67,18 @@ and its evidence underneath. DWS Vault is the "secure data vaults" part of that 
 | `images/`                           | DWS Vault and KYA v3 illustrations                        |
 | `scripts/check-public-boundary.mjs` | CI check that keeps implementation out of this repository |
 
+## Related repositories
+
+| Repository | Relation |
+| --- | --- |
+| [`KYA_V3`](https://github.com/blogtheristo/KYA_V3) | Open specification of what an agent may do; a vault releases a secret only within those rights |
+
+## Updates
+
+Dependabot proposes updates to the CI actions every week as pull requests. Everything changes by
+pull request only; nothing is merged automatically. Changes to the principles are listed in
+`CHANGELOG.md`.
+
 Contributions to the principles are welcome by pull request. Implementation code is not accepted
 here; CI rejects it (`scripts/check-public-boundary.mjs`).
 
